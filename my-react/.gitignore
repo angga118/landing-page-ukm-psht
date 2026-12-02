@@ -12,9 +12,6 @@ dist
 dist-ssr
 *.local
 
-# Upload lokal (dev fallback blob)
-api/uploads/
-
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
@@ -25,6 +22,3 @@ api/uploads/
 *.njsproj
 *.sln
 *.sw?
-
-.vercel
-.env*
